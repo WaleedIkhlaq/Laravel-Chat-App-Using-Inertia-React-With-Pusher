@@ -1,0 +1,134 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family         : "Montserrat", sans-serif;
+    font-optical-sizing : auto;
+    font-weight         : normal;
+    font-style          : normal;
+}
+
+body {
+    background-color : #f4f4f4;
+    margin           : 0;
+    padding          : 0;
+}
+
+.border-purple {
+    border-color : #9B177E !important;
+}
+
+.color-purple {
+    color : #9B177E !important;
+}
+
+.bg-purple {
+    background-color : #9B177E !important;
+}
+
+.hover-purple:hover {
+    background : rgba(155, 23, 126, 0.1);
+}
+
+.input-error {
+    border-color : #ea5455 !important;
+}
+
+.label-required::after {
+    content : " *";
+    color   : #ff0000;
+}
+
+.form-control:focus {
+    box-shadow   : none;
+    border-color : #9B177E;
+}
+
+.form-control {
+    border : 1px solid #dbdade;
+}
+
+.bg-light-purple {
+    background-color : rgba(155, 23, 126, 0.1);
+}
+
+.online-users::-webkit-scrollbar, .messages-list::-webkit-scrollbar {
+    width : 5px;
+}
+
+.online-users::-webkit-scrollbar-track, .messages-list::-webkit-scrollbar-track {
+    background : #f1f1f1;
+}
+
+.online-users::-webkit-scrollbar-thumb, .messages-list::-webkit-scrollbar-thumb {
+    background : #9B177E;
+}
+
+.online-users::-webkit-scrollbar-thumb:hover, .messages-list::-webkit-scrollbar-thumb:hover {
+    background : #555;
+}
+
+.form-control, select, select.select2, .light-style .select2-container--default .select2-selection, .select2-container--default .select2-search--dropdown .select2-search__field, .layout-wrapper:not(.layout-horizontal) .bg-menu-theme .menu-inner .menu-item .menu-link, button, a, .dt-buttons.btn-group button, .layout-navbar.navbar-detached, .select2-results__option[role=option], .input-group-text, .btn, .form-check-input[type=checkbox], input[type=checkbox], .alert {
+    border-radius : 0 !important;
+}
+
+.messages-list {
+    display        : flex;
+    flex-direction : column;
+    gap            : 12px;
+    padding        : 20px;
+    height         : 75vh;
+    overflow-y     : auto;
+}
+
+.message {
+    max-width     : 30%;
+    padding       : 10px 14px;
+    border-radius : 16px;
+    font-size     : 15px;
+    position      : relative;
+    display       : inline-block;
+    word-wrap     : break-word;
+}
+
+.message p {
+    margin-bottom : 6px;
+}
+
+.message .time {
+    font-size  : 12px;
+    font-style : italic;
+}
+
+.message.received {
+    align-self : flex-start;
+    text-align : left;
+    color      : #000;
+}
+
+.message.sent {
+    align-self : flex-end;
+    text-align : right;
+}
+
+.sentBy {
+    font-size  : 12px;
+    font-style : italic;
+}
+
+.fs-7 {
+    font-size : 14px;
+}
+
+.fs-8 {
+    font-size : 12px;
+}
+
+.online-users {
+    height : 70vh;
+}
+
+.online-user:hover {
+    background-color : rgba(155, 23, 126, 0.1);
+    cursor           : pointer;
+}
